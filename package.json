@@ -1,0 +1,28 @@
+﻿{
+  "name": "baidu-pan-mcp-server",
+  "version": "1.0.0",
+  "description": "百度网盘 MCP Server - 让 AI 助手操作百度网盘",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "baidu-pan-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "inspect": "npx @modelcontextprotocol/inspector node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "baidu", "pan", "netdisk", "ai", "claude", "codex"],
+  "license": "MIT"
+}
